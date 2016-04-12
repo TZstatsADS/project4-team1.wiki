@@ -11,4 +11,7 @@ html layout templates: http://getbootstrap.com/
 html grid templates: https://getbootstrap.com/examples/grid/
 
 deploy flask web app through heroku: https://devcenter.heroku.com/articles/deploying-python#prerequisites
+
+https://devcenter.heroku.com/articles/python-gunicorn
+
 --Chenlu
