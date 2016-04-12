@@ -12,9 +12,12 @@ html grid templates: https://getbootstrap.com/examples/grid/
 
 deploy flask web app through heroku: https://devcenter.heroku.com/articles/deploying-python#prerequisites
 
-https://devcenter.heroku.com/articles/python-gunicorn
+    https://devcenter.heroku.com/articles/python-gunicorn
 
-Procfile of flask web app: http://stackoverflow.com/questions/18670186/launching-an-app-in-heroku-what-is-procfile-web-command
+    Procfile of flask web app: http://stackoverflow.com/questions/18670186/launching-an-app-in-heroku-what-is-procfile-web-command
 
-add listen address in app.py http://stackoverflow.com/questions/17260338/deploying-flask-with-heroku
+    add listen address in app.py http://stackoverflow.com/questions/17260338/deploying-flask-with-heroku
+
+    deploy the existing app on heroku: https://devcenter.heroku.com/articles/git
+
 --Chenlu
