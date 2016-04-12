@@ -14,4 +14,6 @@ deploy flask web app through heroku: https://devcenter.heroku.com/articles/deplo
 
 https://devcenter.heroku.com/articles/python-gunicorn
 
+Procfile of flask web app: http://stackoverflow.com/questions/18670186/launching-an-app-in-heroku-what-is-procfile-web-command
+
 --Chenlu
