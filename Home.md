@@ -16,4 +16,5 @@ https://devcenter.heroku.com/articles/python-gunicorn
 
 Procfile of flask web app: http://stackoverflow.com/questions/18670186/launching-an-app-in-heroku-what-is-procfile-web-command
 
+add listen address in app.py http://stackoverflow.com/questions/17260338/deploying-flask-with-heroku
 --Chenlu
