@@ -6,11 +6,11 @@ http://codehandbook.org/python-flask-and-jquery-ajax-post/
 
 2. installe mysql on mac: https://www.youtube.com/watch?v=MCn10HWUxwo
 
-3 html layout templates: http://getbootstrap.com/
+3. html layout templates: http://getbootstrap.com/
 
 html grid templates: https://getbootstrap.com/examples/grid/
 
-4 deploy flask web app through heroku: https://devcenter.heroku.com/articles/deploying-python#prerequisites
+4. deploy flask web app through heroku: https://devcenter.heroku.com/articles/deploying-python#prerequisites
 
 https://devcenter.heroku.com/articles/python-gunicorn
 
