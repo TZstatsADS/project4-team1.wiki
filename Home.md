@@ -20,4 +20,6 @@ Welcome to the project4-team1 wiki!
 
   deploy the existing app on heroku: https://devcenter.heroku.com/articles/git
 
+5. create github using an existing local project: https://help.github.com/articles/adding-an-existing-project-to-github-using-the-command-line/
+ 
 --Chenlu
