@@ -5,6 +5,7 @@ Welcome to the project4-team1 wiki!
   http://codehandbook.org/python-flask-and-jquery-ajax-post/
 
 2. installe mysql on mac: https://www.youtube.com/watch?v=MCn10HWUxwo
+  mysql tutorial:https://www.youtube.com/watch?v=yPu6qV5byu4
 
 3. html layout templates: http://getbootstrap.com/
 
